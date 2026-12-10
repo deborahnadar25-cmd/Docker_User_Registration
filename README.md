@@ -29,9 +29,14 @@ Project Structure
 
   How To Run.
 
-  1. Build Docker Image
+  1. Build Docker Image :
      https://hub.docker.com/r/deborah25/docker-user-registration
 
-  2. Run Docker Container
+  2. Run Docker Container :
        docker run -d -p 8000:8000 --name user-registration-container deborah25/docker-user-registration:tagname
+
+  3. Open Application :
+     http://localhost:8000
+
+  4. 
   
