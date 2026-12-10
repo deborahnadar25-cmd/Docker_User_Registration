@@ -26,3 +26,6 @@ Project Structure
 - "database.py" - Database connection
 - "Dockerfile" - Docker configuration
 - "docker-compose.yml" - Docker Compose configuration
+
+  How To Run.
+  
