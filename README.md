@@ -1,3 +1,28 @@
 Docker User Registration Using FastAPI
+
 Project Description
 
+This project is a User Registration application developed using Python and FastAPI. It uses Docker for containerization.
+
+Technologies Used
+
+- Python
+- FastAPI
+- SQLAlchemy
+- Alembic
+- Docker
+
+Features
+
+- User Registration
+- User Management
+- Database Integration
+- Docker Containerization
+
+Project Structure
+
+- "main.py" - Main application
+- "models.py" - Database models
+- "database.py" - Database connection
+- "Dockerfile" - Docker configuration
+- "docker-compose.yml" - Docker Compose configuration
