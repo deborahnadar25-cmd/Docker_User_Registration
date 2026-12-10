@@ -28,4 +28,7 @@ Project Structure
 - "docker-compose.yml" - Docker Compose configuration
 
   How To Run.
+
+  1. Build Docker Image
+     
   
