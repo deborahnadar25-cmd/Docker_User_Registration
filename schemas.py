@@ -4,7 +4,7 @@ from pydantic import BaseModel, ConfigDict, EmailStr
 class UserCreate(BaseModel):
     name: str
     surname: str
-    email: str
+    email: EmailStr
     age: int
 
 
@@ -12,7 +12,7 @@ class UserResponse(BaseModel):
     id: int
     name: str
     surname: str
-    email: str
+    email: EmailStr
     age: int
 
     model_config = ConfigDict(from_attributes=True)
@@ -21,5 +21,5 @@ class UserResponse(BaseModel):
 class UserUpdate(BaseModel):
     name: str
     surname: str
-    email: str
+    email: EmailStr
     age: int

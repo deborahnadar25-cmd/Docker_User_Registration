@@ -24,4 +24,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: dishagorale1023/docker-user-management-system:1.0
+          tags: deborah25/docker-user-registration:tagname
