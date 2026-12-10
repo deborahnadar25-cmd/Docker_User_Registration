@@ -33,5 +33,5 @@ Project Structure
      https://hub.docker.com/r/deborah25/docker-user-registration
 
   2. Run Docker Container
-     
+       docker run -d -p 8000:8000 --name user-registration-container deborah25/docker-user-registration:tagname
   
