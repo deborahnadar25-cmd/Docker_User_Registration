@@ -6,3 +6,4 @@ alembic
 python-dotenv
 pytest
 httpx
+jaraco-context>=6.1.0
