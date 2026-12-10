@@ -38,5 +38,10 @@ Project Structure
   3. Open Application :
      http://localhost:8000
 
-  4. 
+  4. Open API Documentation :
+      http://localhost:8000/docs
+
+  Author
+
+  Deborah Nadar
   
